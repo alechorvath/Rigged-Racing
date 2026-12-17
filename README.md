@@ -4,6 +4,8 @@
 
 Rigged Racing is a top-down racing prototype by BigAl25 for [GMTK Game Jam 2023](https://itch.io/jam/gmtk-2023/rate/2162727). The cars drive themselves. Drop oil barrels and bear traps in front of rivals, or give the red car a boost with a gas can.
 
+GMTK Game Jam 2023 submission: #2819 overall and #2361 in Enjoyment. The jam had 6,677 entries; this result is based on 9 ratings. [Results](https://itch.io/jam/gmtk-2023/rate/2162727)
+
 [Windows build on itch.io](https://bigal25.itch.io/rigged-racing)
 
 ![Rigged Racing cover showing four pixel-art cars on a track](dev/cover.png)
