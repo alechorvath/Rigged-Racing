@@ -1,10 +1,14 @@
 # Rigged Racing
 
-![Rigged Racing cover showing four pixel-art cars on a track](dev/cover.png)
+![Rigged Racing title on a checkered banner](dev/banner.png)
 
 Rigged Racing is a top-down racing prototype by BigAl25 for [GMTK Game Jam 2023](https://itch.io/jam/gmtk-2023/rate/2162727). The cars drive themselves. Drop oil barrels and bear traps in front of rivals, or give the red car a boost with a gas can.
 
-This source snapshot came from `GMTK 2023.zip`. Its exact revision and relationship to the [Windows build on itch.io](https://bigal25.itch.io/rigged-racing) are unverified. The cover matches the itch.io cover.
+[Windows build on itch.io](https://bigal25.itch.io/rigged-racing)
+
+![Rigged Racing cover showing four pixel-art cars on a track](dev/cover.png)
+
+This source snapshot came from `GMTK 2023.zip`. Its exact revision and match to the Windows build are unverified.
 
 ## Run from source
 
@@ -15,11 +19,19 @@ python3 -m pip install -r requirements.txt
 python3 rigged_racing.py
 ```
 
-Choose **Start** or **Tutorial** with the mouse. Hold the **left mouse button** to grab and drag items, then release to drop them. **Right-click** to switch the camera between the red car and the leading rival. Press **Space** after the race to restart or **Esc** to leave the tutorial.
+## Controls
 
-## Source and art
+| Input | Action |
+| --- | --- |
+| Left mouse button | Select **Start** or **Tutorial**, or drag and release items during a race |
+| Right mouse button | Switch the camera between the red car and the leading rival |
+| Space | Restart after the race ends |
+| Esc | Exit the tutorial |
 
-- `rigged_racing.py` runs the menu, tutorial, race, and item effects. The other Python files handle rendering, UI, and particles.
+## Source layout
+
+- `rigged_racing.py` runs the menu, tutorial, race, and item effects.
+- `ui.py`, `sprite.py`, `text.py`, and `particles.py` support the interface, sprite animation, text, and visual effects.
 - `data/` contains the game art, font, music, and sound effects. `dev/` contains editable Aseprite files, artwork, and visual references.
 
 ## Credits
